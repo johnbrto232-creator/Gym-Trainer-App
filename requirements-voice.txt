@@ -1,0 +1,4 @@
+# Optional: spoken cues and voice commands. Install with setup_voice.bat (or: pip install -r requirements-voice.txt).
+pyttsx3        # spoken cues: uses the PC's own text-to-speech voices, works offline
+vosk           # offline speech recognition for voice commands
+sounddevice    # microphone access (opened only while you press Listen)

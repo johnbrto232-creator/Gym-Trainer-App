@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+data/*.db
+data/*.bak*
+models/*.task
+models/vosk-model-*/
+models/*.zip*

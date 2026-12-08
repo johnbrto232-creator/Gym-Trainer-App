@@ -1,0 +1,20 @@
+AI Gym Trainer Part 12.4 profile placement and sidebar cleanup
+
+Command: python -m compileall -q .
+Result: all project Python files compiled successfully.
+
+Command: python -m pytest -q
+Result: 478 passed
+
+Part 12.4 regression coverage verifies that account identity and Switch user are shown on Profile rather than
+in the sidebar; the account label updates after saving a profile-name change; the sidebar theme control uses a
+sun icon in Dark mode and a moon icon in Light mode; Settings contains only global preferences and no dummy
+training-profile card or Beginner/Hypertrophy/Powerlifter options. The Profile screen retains the real expandable
+training archetype preferences.
+
+Previous Part 12.3 coverage remains: 100 repeated exercise-library search/filter updates preserve a fixed pool
+of 12 exercise cards and constant widget count; SQL search uses bounded pagination; Migration 7 is idempotent.
+
+The test suite uses a strict fake CustomTkinter layer and does not check actual Windows layout, font glyph
+rendering, physical webcam operation, camera permissions, microphone/speaker hardware, or process RSS over a
+long-running session. Those require testing on the target PC.

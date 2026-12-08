@@ -1,0 +1,5 @@
+# Optional: camera rep counting. Install with setup_camera.bat (or: pip install -r requirements-camera.txt).
+# MediaPipe supports Python 3.9 to 3.12 at the time of writing.
+opencv-python
+mediapipe
+pillow
